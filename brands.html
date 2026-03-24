@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Brands - Mobile Info Hub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar (same as index.html) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/mobile.png" alt="Mobile Info Hub" height="70" width="70">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="brands.html">Brands</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Brands Hero Section -->
+    <section class="brands-hero-section">
+        <div class="brands-hero-overlay"></div>
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-12 text-center text-white">
+                    <h1 class="display-3 fw-bold mb-4 animate__animated animate__fadeInDown">Mobile Brands</h1>
+                    <p class="lead animate__animated animate__fadeInUp animate__delay-1s">Explore phones by your favorite brands</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Filter -->
+    <section class="py-4 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="input-group animate__animated animate__fadeIn">
+                        <span class="input-group-text bg-white border-end-0"><i class="bi bi-search"></i></span>
+                        <input type="text" class="form-control border-start-0" id="brandSearch" placeholder="Search brands...">
+                        <button class="btn btn-primary text-dark" type="button">Search</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Brands -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">Popular Brands</h2>
+                    <p class="lead">Browse phones from top manufacturers</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <!-- Apple -->
+                <div class="col-md-6 col-lg-3 animate__animated animate__fadeInLeft">
+                    <div class="card brand-card h-100">
+                        <div class="brand-logo">
+                            <img src="images/iphone14.png" alt="Apple">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Apple</h5>
+                            <p class="card-text">iPhone series with iOS ecosystem</p>
+                            <a href="#" class="btn btn-outline-primary stretched-link">View Phones</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Samsung -->
+                <div class="col-md-6 col-lg-3 animate__animated animate__fadeInLeft animate__delay-1s">
+                    <div class="card brand-card h-100">
+                        <div class="brand-logo">
+                            <img src="images/sum.png" alt="Samsung">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Samsung</h5>
+                            <p class="card-text">Galaxy series with Android</p>
+                            <a href="#" class="btn btn-outline-primary stretched-link">View Phones</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Xiaomi -->
+                <div class="col-md-6 col-lg-3 animate__animated animate__fadeInRight animate__delay-1s">
+                    <div class="card brand-card h-100">
+                        <div class="brand-logo">
+                            <img src="images/xiomi.png" alt="Xiaomi">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Xiaomi</h5>
+                            <p class="card-text">Redmi and Mi series</p>
+                            <a href="#" class="btn btn-outline-primary stretched-link">View Phones</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- OnePlus -->
+                <div class="col-md-6 col-lg-3 animate__animated animate__fadeInRight">
+                    <div class="card brand-card h-100">
+                        <div class="brand-logo">
+                            <img src="images/xiomi.png" alt="OnePlus">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title">OnePlus</h5>
+                            <p class="card-text">Flagship killers</p>
+                            <a href="#" class="btn btn-outline-primary stretched-link">View Phones</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Brands -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">All Brands</h2>
+                    <p class="lead">Comprehensive list of mobile phone manufacturers</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-6 col-md-4 col-lg-3 col-xl-2 animate__animated animate__fadeIn">
+                    <div class="card all-brand-card h-100">
+                        <div class="card-body text-center">
+                            <img src="images/applelogo.png" alt="Apple" class="img-fluid mb-3" style="height: 50px;">
+                            <h6 class="card-title mb-0">Apple</h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 col-xl-2 animate__animated animate__fadeIn">
+                    <div class="card all-brand-card h-100">
+                        <div class="card-body text-center">
+                            <img src="images/sumlogo.png" alt="Samsung" class="img-fluid mb-3" style="height: 50px;">
+                            <h6 class="card-title mb-0">Samsung</h6>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-6 col-md-4 col-lg-3 col-xl-2 animate__animated animate__fadeIn">
+                    <div class="card all-brand-card h-100">
+                        <div class="card-body text-center">
+                            <img src="images/xiomilogo.png" alt="Samsung" class="img-fluid mb-3" style="height: 50px;">
+                            <h6 class="card-title mb-0">xiomi</h6>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-6 col-md-4 col-lg-3 col-xl-2 animate__animated animate__fadeIn">
+                    <div class="card all-brand-card h-100">
+                        <div class="card-body text-center">
+                            <img src="images/infinixlogo.png" alt="Samsung" class="img-fluid mb-3" style="height: 50px;">
+                            <h6 class="card-title mb-0">infinix</h6>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-6 col-md-4 col-lg-3 col-xl-2 animate__animated animate__fadeIn">
+                    <div class="card all-brand-card h-100">
+                        <div class="card-body text-center">
+                            <img src="images/realmelogo.png" alt="Samsung" class="img-fluid mb-3" style="height: 50px;">
+                            <h6 class="card-title mb-0">realme</h6>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-6 col-md-4 col-lg-3 col-xl-2 animate__animated animate__fadeIn">
+                    <div class="card all-brand-card h-100">
+                        <div class="card-body text-center">
+                            <img src="images/huawalogo.png" alt="Samsung" class="img-fluid mb-3" style="height: 50px;">
+                            <h6 class="card-title mb-0">Hauwawei</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phone Models -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">Latest Models</h2>
+                    <p class="lead">Recently released smartphones</p>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Footer (same as index.html) -->
+    <footer class="bg-dark text-white py-4">
+        <!-- Footer content from index.html -->
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
